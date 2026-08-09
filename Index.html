@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>میری ویب سائٹ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>میری ویب سائٹ</h1>
+
+    <nav>
+        <a href="#home">وسیم</a>
+        <a href="#about">سے</a>
+        <a href="#contact">رابطہ کریں</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>السلام علیکم!</h2>
+    <p>میری ویب سائٹ میں خوش آمدید۔</p>
+<button onclick="showMessage()">کلک کریں</button>
+
+<p id="message"></p>
+
+<script>
+function showMessage() {
+    document.getElementById("message").innerText =
+        "شکریہ! آپ نے میری ویب سائٹ کا بٹن دبایا۔";
+}
+</script>
+</section>
+
+<section id="about">
+    <h2>ہمارے بارے میں</h2>
+    <p>یہ میری پہلی ویب سائٹ ہے۔ میں ویب ڈویلپمنٹ سیکھ رہا ہوں۔</p>
+</section>
+<section id="contact">
+    <h2>ہم سے رابطہ کریں</h2>
+    <p>ہم سے رابطہ کرنے کے لیے یہاں کلک کریں۔</p>
+
+    <form action="https://formsubmit.co/waximkhanxhikrani@gmail.com" method="POST">
+
+        <input type="text" name="name" placeholder="اپنا نام لکھیں" required>
+
+        <input type="email" name="email" placeholder="اپنی ای میل لکھیں" required>
+
+        <textarea name="message" placeholder="اپنا پیغام لکھیں" required></textarea>
+
+        <input type="hidden" name="_subject" value="میری ویب سائٹ سے نیا پیغام">
+
+        <input type="hidden" name="_template" value="table">
+
+        <button type="submit">پیغام بھیجیں</button>
+
+    </form>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
